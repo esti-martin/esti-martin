@@ -1,21 +1,19 @@
 <h1><b>¡Hola! Soy Esti </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-## Diseñadora UX/UI y Front-end
+## Diseñadora UX/UI con foco en accesibilidad
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emartinborja/) 
 [![Portfolio](https://img.shields.io/badge/Portfolio-40E0D0?style=for-the-badge&logo=aboutdotme&logoColor=black&color=E0FFFF)](https://www.emartinborja.myportfolio.com/)
 
-Desde que descubrí el mundo de la **experiencia de usuario** y la **accesibilidad**, procuro que todos mis diseños estén **centrados en las personas**, sean cuales sean sus condiciones y vivencias. 
+Soy **diseñadora UX** y pongo a las personas en el centro de cada proyecto. Me enfoco en comprender sus necesidades y procuro que la **accesibilidad** forme parte del proceso de diseño desde el principio, para crear productos digitales claros, útiles e inclusivos para todas las personas.
 
-Con 8 años de experiencia en **diseño gráfico** y **marketing digital** he ayudado a **mejorar la estrategia digital** de varias empresas. He trabajado con CMSs como WordPress y Prestashop, utilizando HTML y CSS para optimizar su rendimiento y diseño. Además, he creado diversos materiales online y offline con Illustrator, maquetado catálogos y manuales con Indesign, creado contenido en vídeo, fotografías y escrito para las redes sociales y he planificado campañas de email marketing. 
+Mi trayectoria profesional en diseño digital me ha permitido desarrollar una visión holística de los productos digitales, combinando las necesidades de las personas con los objetivos de negocio y las posibilidades técnicas. Antes de especializarme en UX, trabajé durante 8 años en diseño gráfico, marketing digital y diseño web, una experiencia que hoy me aporta una perspectiva amplia a la hora de abordar un proyecto.
+
+Me considero una diseñadora curiosa, comprometida y versátil, con especial interés por crear experiencias que funcionen para personas diversas y que sean accesibles desde el principio. 
 
 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTRhYmozN3hua3Vmam40YXpndnhpaGJtM3hraWFjcWZ2a2xwMThmdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1GEATImIxEXVR79Dhk/giphy.gif">
 
-Actualmente, estoy ampliando mis conocimientos en desarrollo web **front-end** (HTML, CSS, Javascript, Git, React...), lo que me permite entender mejor al departamento de desarrollo y planificar mis diseños de forma más realista. Aunque utilizo la IA en mi día a día, me encanta el código limpio y semático que los humanos puedan entender.
-
-A pesar de estar dando mis primeros pasos en el mundo del UX/UI y el front-end, mi trayectoria profesional me ha dado una visión holística de lo que es un producto digital, abarcando diseño, negocio y desarrollo.
-
-Si buscas una diseñadora comprometida, versátil y en constante evolución, me encantaría que hablásemos.<br><br><br>
+Si buscas a alguien que combine una mirada centrada en las personas con conocimientos de diseño, negocio y tecnología, me encantará que hablemos.<br><br><br>
 
 ## Lenguajes 📖
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
