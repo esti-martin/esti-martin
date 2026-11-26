@@ -37,9 +37,9 @@ Si buscas a alguien que combine una mirada centrada en las personas con conocimi
 ## Más sobre mi
 
 - 👯 Soy diseñadora UX/UI con foco en accesibilidad.
-- 💬 2 años de experiencia en diseño UX/UI y 8 en diseño gráfico y marketing digital<br><br><br>
+- 💬 2 años de experiencia en diseño UX/UI y 8 en diseño gráfico y marketing digital
 - 🔭 Estudié el grado en Diseño Digital 
-- 🌱 Pero no paro de formarme (accesibilidad, sistemas de diseño, front-end...)
+- 🌱 Pero no paro de formarme (accesibilidad, sistemas de diseño, front-end...)<br><br><br>
 
 ## Últimos repositorios
 
