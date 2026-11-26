@@ -38,10 +38,10 @@ Si buscas una diseñadora comprometida, versátil y en constante evolución, me 
 
 ## Más sobre mi
 
-- 🌱 Actualmente, estudio Front-end en Factoria F5.
-- 🔭 Estudié el grado en Diseño Digital.
 - 👯 Soy diseñadora UX/UI con foco en accesibilidad.
 - 💬 2 años de experiencia en diseño UX/UI y 8 en diseño gráfico y marketing digital<br><br><br>
+- 🔭 Estudié el grado en Diseño Digital 
+- 🌱 Pero no paro de formarme (accesibilidad, sistemas de diseño, front-end...)
 
 ## Últimos repositorios
 
